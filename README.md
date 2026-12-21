@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Rushikesh Pawar
+# 👋 Hey, I'm Rushikesh Pawar
 
 ### 💻 Python Developer | Django | React | Backend Development | AWS & DevOps
 
@@ -127,24 +127,11 @@ A platform designed to connect villagers with local administration.
 
 🔗 [GitHub Repository](https://github.com/Developer-Rushikesh/GRAMCONNECT)
 
----
-
-## 📊 GitHub Analytics
+### 🏆 GitHub Achievements
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Developer-Rushikesh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developer-Rushikesh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Developer-Rushikesh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4" width="100%" />
 </p>
 
-### ⭐ Repository Stars & Contributions
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com?user=Developer-Rushikesh&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
-### 📈 Contribution Activity Graph
-
-<p align="center">
-  <a href="https://github.com/Developer-Rushikesh">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Developer-Rushikesh&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
-  </a
+## Rushikesh Vikas Pawar ##
