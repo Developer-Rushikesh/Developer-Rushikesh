@@ -1,32 +1,150 @@
-<h1 align="center">Hi 👋, I'm Rushikesh Pawar</h1>
-<h3 align="center">A Software Developer from India</h3>
+# 👋 Hi, I'm Rushikesh Pawar
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=developer-rushikesh&label=Profile%20views&color=0e75b6&style=flat" alt="developer-rushikesh" /> </p>
+### 💻 Python Developer | Django | React | Backend Development | AWS & DevOps
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=developer-rushikesh" alt="developer-rushikesh" /></a> </p>
-
-- 🔭 I’m currently working on [Khet Sathi](https://khet-saathi-wheat.vercel.app/)
-
-- 🌱 I’m currently learning **Django REST Framework,Backend Developer**
-
-- 👨‍💻 All of my projects are available at [https://portfolio-sigma-three-zoapxkc9k5.vercel.app/](https://portfolio-sigma-three-zoapxkc9k5.vercel.app/)
-
-- 💬 Ask me about **I'm a software developer with real-world experience from internships, where I built web applications using Python, Django, and React.js. I've worked on creating and testing APIs, developing backend parts, and creating Models . I'm also familiar with tools like Postman, PostgreSQL, and Git, and Github or how to integrate payment gateways. My experience includes working on live projects and collaborating with teams. I'm currently studying Computer Science, set to graduate in 2027, and I'm really passionate about backend and full-stack development.**
-
-- 📫 How to reach me **rushikeshpawar977@gmail.com**
-
-- 📄 Know about my experiences [https://portfolio-sigma-three-zoapxkc9k5.vercel.app/](https://portfolio-sigma-three-zoapxkc9k5.vercel.app/)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://linkedin.com/in/rushikesh-pawar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://linkedin.com/in/rushikesh-pawar" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+%7C+Django+%7C+REST+APIs;Backend+%26+Full+Stack+Development;Building+Real-World+Projects;Always+Learning+and+Building!" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/Developer-Rushikesh">
+    <img src="https://komarev.com/ghpvc/?username=Developer-Rushikesh&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
+  <img src="https://img.shields.io/github/followers/Developer-Rushikesh?label=Followers&style=social" alt="GitHub Followers" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=developer-rushikesh&show_icons=true&locale=en&layout=compact" alt="developer-rushikesh" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=developer-rushikesh&show_icons=true&locale=en" alt="developer-rushikesh" /></p>
+## 🚀 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=developer-rushikesh&" alt="developer-rushikesh" /></p>
+I'm Rushikesh Vikas Pawar, a Computer Science Engineering student from India, passionate about backend and full-stack development.
+
+- 🎓 B.Tech Computer Science Engineering — Expected 2027
+- 🔭 Currently working on **Khet Sathi**
+- 🌱 Learning **Django REST Framework, API Development, and Backend Engineering**
+- 💻 Building web applications using Python, Django, React, and JavaScript.
+- 🔌 Experienced with REST API development and testing using Postman.
+- 🗄️ Working with PostgreSQL and relational databases.
+- ☁️ Exploring AWS, Docker, Jenkins, and DevOps.
+- 🎯 Interested in Software Development and Backend Engineering.
+- 🤝 Open to learning, collaboration, and opportunities.
+
+---
+
+## 🛠️ Languages and Technologies
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,bash" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flask" />
+</p>
+
+### Database & API Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,postman" />
+</p>
+
+### Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,terraform,ansible,linux,nginx" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 🌟 Featured Projects
+
+### 1. 🛡️ SiteShield — Website & API Monitoring
+
+A web monitoring application designed to monitor website availability, API responses, and performance.
+
+**Features:**
+- Website and API health monitoring.
+- HTTP status code tracking.
+- Response time monitoring.
+- Health score calculation.
+- PDF monitoring reports.
+- Email, SMS, and WhatsApp alert integrations.
+
+**Tech Stack:** Python, Django, React, SQLite, Vercel, Render.
+
+🔗 [GitHub Repository](https://github.com/Developer-Rushikesh/SiteShield) | [Live Demo](https://site-shield-rose.vercel.app/)
+
+### 2. 🌾 Khet Sathi — Smart Agriculture Management
+
+An agriculture management platform designed to help farmers manage their farming activities.
+
+**Features:**
+- Farmer dashboard.
+- Crop and farm management.
+- Expense tracking.
+- Admin dashboard and role-based access.
+- Activity management.
+
+**Tech Stack:** React, Django REST Framework, SQLite, Vercel, Render.
+
+🔗 [GitHub Repository](https://github.com/Developer-Rushikesh/Khet-Saathi) | [Live Demo](https://khet-saathi-wheat.vercel.app/)
+
+### 3. 🌱 FloraScan AI — Crop Disease Detection
+
+An AI-powered application for detecting plant leaf diseases and generating pathology reports.
+
+**Features:**
+- Apple and tomato leaf disease detection.
+- Image upload and prediction.
+- AI-based classification.
+- PDF pathology reports.
+
+**Tech Stack:** Python, Django, TensorFlow, MobileNetV2.
+
+🔗 [GitHub Repository](https://github.com/Developer-Rushikesh/Crop-Disease-Detection-MIN)
+
+### 4. 🏘️ GRAMCONNECT — Village Issue Management
+
+A platform designed to connect villagers with local administration.
+
+**Features:**
+- Submit village-related issues.
+- Upload supporting photographs.
+- Admin and village authority dashboard.
+- Issue status tracking.
+- Announcements and replies.
+
+**Tech Stack:** React, Django, Python, SQLite.
+
+🔗 [GitHub Repository](https://github.com/Developer-Rushikesh/GRAMCONNECT)
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Developer-Rushikesh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developer-Rushikesh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</p>
+
+### ⭐ Repository Stars & Contributions
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.demolab.com?user=Developer-Rushikesh&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+### 📈 Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/Developer-Rushikesh">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Developer-Rushikesh&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+  </a
