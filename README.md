@@ -1,290 +1,294 @@
-# 👋 Hey, I'm Rushikesh Pawar
+ <div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=230&section=header&text=RUSHIKESH%20PAWAR&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=PYTHON%20DEVELOPER%20%7C%20BACKEND%20ENGINEER%20%7C%20CLOUD%20%26%20DEVOPS&descAlignY=58&descSize=15" width="100%" alt="Rushikesh Pawar Profile Banner"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00B4DB&height=220&section=header&text=RUSHIKESH%20PAWAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPER%20%7C%20APPLICATION%20SUPPORT%20%7C%20SAP%20ABAP&descAlignY=58&descSize=16" width="100%" alt="Rushikesh Pawar"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Python+%7C+Django+%7C+Django+REST+Framework;Backend+%26+Full+Stack+Development;Building+Real-World+Web+Applications;REST+APIs+%7C+PostgreSQL+%7C+React;Learning+Cloud+%26+DevOps+Technologies" alt="Typing SVG"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Software+Developer;Python+%7C+Django+%7C+React+Developer;Application+Support+%7C+Linux+%7C+Troubleshooting;Aspiring+SAP+ABAP+Developer;REST+APIs+%7C+AWS+%7C+DevOps;Building+Real-World+Software+Products" alt="Typing SVG"/>
 
-<p align="center">
-  <a href="https://github.com/Developer-Rushikesh">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://github.com/Developer-Rushikesh?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
-  </a>
-</p>
+Building applications. Solving problems. Supporting systems. Exploring enterprise technologies.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Developer-Rushikesh&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/Developer-Rushikesh?label=Followers&style=flat-square&color=blue" alt="GitHub Followers"/>
-</p>
+<br/>
+
+<a href="https://github.com/Developer-Rushikesh"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://growmoreitservices.com/"><img src="https://img.shields.io/badge/Growmore_IT_Services-Visit-00B4DB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.instagram.com/mirai_code_marathi/"><img src="https://img.shields.io/badge/Instagram-mirai_code_marathi-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Developer-Rushikesh&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/Developer-Rushikesh?label=Followers&style=social" alt="GitHub Followers" />
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 💫 About Me
 
-I'm **Rushikesh Vikas Pawar**, a Computer Science Engineering student from India, passionate about backend development, building useful applications, and solving real-world problems through technology.
+<div align="center">
 
-I enjoy developing database-driven applications, designing REST APIs, integrating frontend and backend systems, and exploring cloud technologies.
+*Passionate about software development, backend engineering, application support, and enterprise technologies.*
 
-- 🎓 **Education:** B.Tech in Computer Science Engineering — Expected 2027
-- 💻 **Primary Focus:** Python, Django, Django REST Framework
-- 🌐 **Frontend:** React.js, JavaScript, HTML, CSS
-- 🔌 **Backend:** REST API Development, CRUD Operations, API Integration
-- 🗄️ **Databases:** PostgreSQL, SQLite, MySQL
-- 🧪 **API Testing:** Postman
-- ☁️ **Cloud & DevOps:** Exploring AWS, Docker, Jenkins, Terraform and Ansible
-- 🏗️ **Project Experience:** Developing and deploying real-world web applications
-- 🎯 **Career Interests:** Python Development, Backend Engineering and Software Development
+</div>
 
-<p align="center">
-  <b>💡 Learn Continuously • Build Consistently • Solve Real Problems</b>
-</p>
+- 👨‍💻 **Software Developer:** Building web applications, backend systems and REST APIs.
+- 🎓 **Education:** B.Tech Computer Science Engineering — Expected 2027.
+- 🐍 **Python Development:** Python, Django, Django REST Framework and React.
+- 🔧 **Application Support:** Exploring Linux administration, troubleshooting, log analysis and incident management.
+- 🏢 **SAP ABAP Development:** Learning ABAP programming, SAP fundamentals and enterprise application development.
+- 🚀 **Founder @ Growmore IT Services:** Building software solutions for businesses and rural communities.
+- 🎥 **Content Creator @ mirai_code_marathi:** Sharing programming knowledge in simple Marathi.
+- 🔭 **Currently Working On:** Khet Sathi and real-world full-stack products.
+- 🌱 **Currently Exploring:** SAP ABAP, System Design, AWS Architecture, Docker and CI/CD.
+- 🤝 **Career Interests:** Software Development, Application Support, Backend Development and SAP ABAP Development.
+
+<div align="center">
+
+**🚀 Learn Continuously • Build Creatively • Solve Problems • Grow Consistently**
+
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## 🎯 Career Interests & Technical Focus
 
-### 💻 Programming Languages
+| Career Area | Technologies & Skills |
+|---|---|
+| 💻 **Software Developer** | Python, Django, React, JavaScript, REST APIs, SQL |
+| ⚙️ **Backend Developer** | Django REST Framework, PostgreSQL, API Integration, CRUD |
+| 🖥️ **Application Support** | Linux, Bash, Troubleshooting, Log Analysis, Incident Management |
+| 🏢 **SAP ABAP Developer** | ABAP Programming, SAP Fundamentals, Data Dictionary, Reports |
+| ☁️ **Cloud & DevOps** | AWS, Docker, Jenkins, Terraform, Ansible, Deployment |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,bash" alt="Programming Languages"/>
-</p>
+---
+
+# 💻 Tech Stack
+
+### 🚀 Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![ABAP](https://img.shields.io/badge/SAP_ABAP-0FA6C9?style=for-the-badge&logo=sap&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ### 🎨 Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind" alt="Frontend Technologies"/>
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### ⚙️ Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=django,flask" alt="Backend Technologies"/>
-  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
-</p>
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### 🗄️ Database & API Tools
+### 🏢 SAP & Enterprise Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,postman" alt="Database and API Tools"/>
-</p>
+![SAP ABAP](https://img.shields.io/badge/SAP_ABAP-Learning-0FA6C9?style=for-the-badge&logo=sap&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-Enterprise_Software-0FA6C9?style=for-the-badge&logo=sap&logoColor=white)
 
-### ☁️ Cloud & DevOps
+**Currently Learning:**
+- ABAP Reports and basic programming.
+- Data types, variables and internal tables.
+- Open SQL fundamentals.
+- SAP Data Dictionary fundamentals.
+- SAP GUI and ABAP development environment.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,terraform,ansible,linux,nginx" alt="Cloud and DevOps Technologies"/>
-</p>
+### 🗄️ Database
 
-### 🔧 Development Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,githubactions" alt="Development Tools"/>
-</p>
+### 🖥️ Application Support & System Administration
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Monitoring](https://img.shields.io/badge/Monitoring-0078D4?style=for-the-badge)
+![Troubleshooting](https://img.shields.io/badge/Troubleshooting-005A9C?style=for-the-badge)
+![Incident Management](https://img.shields.io/badge/Incident_Management-CC0000?style=for-the-badge)
+
+### ☁️ Cloud and DevOps
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+### 🛠️ Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
 ## 🌟 Featured Projects
 
-### 1. 🛡️ SiteShield — Website & API Monitoring Platform
+### 1. 🛡️ SiteShield - Website and API Monitoring
 
-<p>
-  <img src="https://img.shields.io/badge/Project-Web%20Monitoring-0A66C2?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Backend-Django-092E20?style=flat-square&logo=django"/>
-  <img src="https://img.shields.io/badge/Frontend-React-20232A?style=flat-square&logo=react"/>
-</p>
+A website and API monitoring platform designed to track website availability, API responses and performance.
 
-A website and API monitoring application designed to track availability, monitor server responses, analyze performance, and generate monitoring reports.
+**Features:**
+- Website and API health monitoring.
+- HTTP status code tracking.
+- Response time monitoring.
+- Health score calculation.
+- PDF monitoring reports.
+- Email, SMS and WhatsApp alerts.
 
-**Key Features**
-- Website and API availability monitoring.
-- HTTP status code tracking (200, 404, 500, 502, etc.).
-- Response time and performance monitoring.
-- Health score calculation (0–100).
-- Monitoring history and PDF report generation.
-- Email, SMS and WhatsApp alert integrations.
-- React frontend with Django backend.
+**Tech Stack:** Python, Django, React, SQLite, Vercel, Render.
 
-**Technology Stack:** Python, Django, React, JavaScript, SQLite, Vercel, Render.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://site-shield-rose.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developer-Rushikesh/SiteShield)
 
-<p>
-  <a href="https://github.com/Developer-Rushikesh/SiteShield">
-    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://site-shield-rose.vercel.app">
-    <img src="https://img.shields.io/badge/Live%20Demo-00A86B?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
+### 2. 🌾 Khet Sathi - Smart Agriculture Management
 
-### 2. 🌾 Khet Sathi — Smart Agriculture Management
+An agriculture management platform designed to help farmers manage their farming activities.
 
-<p>
-  <img src="https://img.shields.io/badge/Project-Agriculture-228B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Backend-Django%20REST-092E20?style=flat-square&logo=django"/>
-  <img src="https://img.shields.io/badge/Frontend-React-20232A?style=flat-square&logo=react"/>
-</p>
-
-An agriculture management platform designed to help farmers organize farming activities, maintain crop information, and track expenses.
-
-**Key Features**
-- Farmer dashboard and activity management.
-- Farm and crop management.
+**Features:**
+- Farmer dashboard.
+- Crop and farm management.
 - Farming expense tracking.
 - Admin dashboard.
-- Role-based access for farmers and administrators.
-- REST API integration between frontend and backend.
+- Role-based access.
+- Activity management.
 
-**Technology Stack:** Python, Django REST Framework, React, JavaScript, SQLite, Vercel, Render.
+**Tech Stack:** React, Django REST Framework, SQLite, Vercel, Render.
 
-<p>
-  <a href="https://github.com/Developer-Rushikesh/Khet-Saathi">
-    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://khet-saathi-wheat.vercel.app">
-    <img src="https://img.shields.io/badge/Live%20Demo-00A86B?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://khet-saathi-wheat.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developer-Rushikesh/Khet-Saathi)
 
-### 3. 🌱 FloraScan AI — Crop Disease Detection
+### 3. 🌱 FloraScan AI - Crop Disease Detection
 
-<p>
-  <img src="https://img.shields.io/badge/Project-Artificial%20Intelligence-6C43C6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AI-MobileNetV2-orange?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Backend-Django-092E20?style=flat-square&logo=django"/>
-</p>
+An AI-powered application for detecting plant leaf diseases and generating reports.
 
-An AI-powered application that analyzes plant leaf images to identify crop diseases and generate downloadable pathology reports.
-
-**Key Features**
+**Features:**
 - Apple and tomato leaf disease detection.
-- Image upload and AI-based prediction.
-- MobileNetV2-based image classification.
-- Prediction confidence handling.
-- PDF pathology report generation.
+- Image upload and prediction.
+- AI-based classification.
+- PDF pathology reports.
 
-**Technology Stack:** Python, Django, TensorFlow Lite, MobileNetV2.
+**Tech Stack:** Python, Django, TensorFlow Lite, MobileNetV2.
 
-<p>
-  <a href="https://github.com/Developer-Rushikesh/Crop-Disease-Detection-MIN">
-    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developer-Rushikesh/Crop-Disease-Detection-MIN)
 
-### 4. 🏘️ GRAMCONNECT — Village Issue Management System
+### 4. 🏘️ GRAMCONNECT - Village Issue Management
 
-<p>
-  <img src="https://img.shields.io/badge/Project-Social%20Impact-008080?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Backend-Django-092E20?style=flat-square&logo=django"/>
-  <img src="https://img.shields.io/badge/Frontend-React-20232A?style=flat-square&logo=react"/>
-</p>
+A platform designed to connect villagers with local administration.
 
-A web application designed to connect villagers with local administration and simplify the process of reporting and tracking village-related issues.
-
-**Key Features**
-- Submit village-related complaints.
+**Features:**
+- Submit village-related issues.
 - Upload supporting photographs.
-- Admin and village authority dashboard.
+- Admin and authority dashboard.
 - Issue status tracking.
-- Announcements and administrative replies.
-- React and Django-based application architecture.
+- Announcements and replies.
 
-**Technology Stack:** Python, Django, React, JavaScript, SQLite.
+**Tech Stack:** React, Django, Python, SQLite.
 
-<p>
-  <a href="https://github.com/Developer-Rushikesh/GRAMCONNECT">
-    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developer-Rushikesh/GRAMCONNECT)
 
 ---
 
 ## 🏆 Achievements
 
-<p>
-  <img src="https://img.shields.io/badge/🏆%20Achievement-2nd%20Prize%20%7C%20ROTREX%202K26-gold?style=for-the-badge"/>
-</p>
-
-- 🥈 **2nd Prize — ROTREX 2K26**, State-Level Project Competition.
-- 🚀 Project: **CyberShield AI** — Cyber Threat Detection System.
-- 🎓 Verified GitHub Student Developer Pack.
+- 🥈 **2nd Prize - ROTREX 2K26**, State-Level Project Competition.
+- 🚀 Project: **CyberShield AI** - Cyber Threat Detection System.
+- 🎓 GitHub Student Developer Pack - Verified Student.
 
 ---
 
 ## 📜 Certifications
 
-- **Foundation in Network and Data Security** — Udemy, January 2026.
-- **Introduction to Cloud Computing** — IBM.
+- 📘 Foundation in Network and Data Security - Udemy, January 2026.
+- ☁️ Introduction to Cloud Computing - IBM.
 
 ---
 
-## 📚 Currently Learning & Improving
+## 📚 Currently Learning
 
-- Advanced Python and Object-Oriented Programming.
-- Django REST Framework and API architecture.
+- Python and advanced programming concepts.
+- Django REST Framework and backend architecture.
 - PostgreSQL and database management.
 - React and frontend integration.
-- AWS cloud fundamentals.
+- Linux, troubleshooting and application support.
+- SAP ABAP programming and SAP fundamentals.
+- AWS cloud services.
 - Docker and containerization.
 - Jenkins and CI/CD pipelines.
 - Terraform and Ansible.
-- Linux and deployment fundamentals.
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Developer-Rushikesh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=Developer-Rushikesh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developer-Rushikesh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Developer-Rushikesh&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true" width="48%" alt="GitHub Statistics"/>
+
+<img src="https://streak-stats.demolab.com/?user=Developer-Rushikesh&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developer-Rushikesh&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" width="48%" alt="Top Languages"/>
+
+</div>
 
 ---
 
-## 🏅 GitHub Trophies
+## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Developer-Rushikesh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="100%" alt="GitHub Trophies"/>
-</p>
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Developer-Rushikesh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" width="100%" alt="GitHub Trophies"/>
+
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Developer-Rushikesh&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Developer-Rushikesh&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
 
 ---
 
-## 🤝 Let's Connect and Build Together!
+## 🤝 Let's Build Something Together!
 
-I'm interested in collaborating on Python development, backend engineering, REST API development, full-stack applications, and cloud-related projects.
+I'm interested in software development, backend engineering, application support, SAP ABAP, and real-world enterprise software solutions.
 
-<p align="center">
-  <a href="https://github.com/Developer-Rushikesh">
-    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Developer-Rushikesh?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Projects-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>⭐ Thanks for visiting my GitHub profile! ⭐</b>
-</p>
+<a href="https://github.com/Developer-Rushikesh">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  <i>"Great things are built one line of code at a time."</i>
-</p>
+<a href="https://growmoreitservices.com/">
+<img src="https://img.shields.io/badge/Growmore_IT_Services-Visit-00B4DB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=100&section=footer" width="100%" alt="Footer Banner"/>
-</p>
+<a href="https://www.instagram.com/mirai_code_marathi/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+⭐ **Thanks for visiting my GitHub profile!** ⭐
+
+<i>"Great things are built one line of code at a time."</i>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4DB,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer Banner"/>
+
+</div>
